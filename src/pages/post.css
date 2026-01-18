@@ -1,0 +1,146 @@
+.post-page {
+    min-height: 100vh;
+    padding: 40px 16px;
+    margin-top: 50px;
+    background: #0b0f16;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.post-card {
+    width: 100%;
+    max-width: 900px;
+    border-radius: 26px;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.35);
+    color: white;
+}
+
+/* field */
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.field label {
+    font-size: 18px;
+    font-weight: 700;
+    color: rgba(255, 255, 255, 0.95);
+}
+
+/* input / textarea */
+.field input,
+.field textarea {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: white;
+    padding: 16px 18px;
+    border-radius: 16px;
+    outline: none;
+    font-size: 16px;
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+    color: rgba(255, 255, 255, 0.35);
+}
+
+.field textarea {
+    height: 160px;
+    resize: none;
+}
+
+/* grid */
+.grid-two {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+.right-side {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* urgency */
+.urgency-row {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.urgency-btn {
+    flex: 1;
+    min-width: 120px;
+    height: 90px;
+    border-radius: 18px;
+    border: 2px solid transparent;
+    background: rgba(255, 255, 255, 0.04);
+    color: white;
+    font-weight: 800;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    transition: 0.2s;
+}
+
+.urgency-btn span {
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.urgency-btn:hover {
+    transform: translateY(-2px);
+}
+
+/* active colors */
+.urgency-btn.low.active {
+    border-color: #2f7fff;
+    box-shadow: 0 0 18px rgba(47, 127, 255, 0.35);
+}
+
+.urgency-btn.medium.active {
+    background: rgba(145, 73, 255, 0.85);
+    box-shadow: 0 0 25px rgba(145, 73, 255, 0.5);
+}
+
+.urgency-btn.urgent.active {
+    border-color: #ff4d00;
+    box-shadow: 0 0 25px rgba(255, 77, 0, 0.45);
+}
+
+/* submit button */
+.submit-btn {
+    width: 100%;
+    height: 64px;
+    border: none;
+    border-radius: 18px;
+    cursor: pointer;
+    font-weight: 800;
+    font-size: 16px;
+    color: white;
+    background: linear-gradient(90deg, #3d7bff, #8a4dff);
+    margin-top: 15px;
+    transition: 0.2s;
+}
+
+.submit-btn:hover {
+    transform: translateY(-2px);
+}
+
+/* responsive */
+@media (max-width: 800px) {
+    .grid-two {
+        grid-template-columns: 1fr;
+    }
+}

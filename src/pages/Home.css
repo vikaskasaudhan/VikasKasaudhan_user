@@ -8,7 +8,9 @@
 /* Hero */
 .home-hero {
     text-align: center;
-    margin-top: 20px;
+    margin-top: 50px;
+    margin-left: 100px;
+    transition: 0.4s ease;
 }
 
 .home-hero h1 {
@@ -88,4 +90,22 @@
 .home-footer span {
     color: #4f7cff;
     font-weight: 700;
+}
+
+.upEffect {
+    display: inline-block;
+    margin-left: 10px;
+    animation: slideUp 0.5s ease-in-out;
+}
+
+@keyframes slideUp {
+    0% {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateY(0px);
+        opacity: 1;
+    }
 }
