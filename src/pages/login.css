@@ -1,0 +1,41 @@
+.container{
+    min-height: 100vh;
+    background: #0b0f16;
+    padding: 40px 18px;
+    min-width: 100%;
+}
+.form{
+    height: 400px;
+    width: 350px;
+    background-color: aliceblue;
+    margin: 5px 5px 5px 5px;
+
+}
+
+.email{
+    border: 2px solid black;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+.pass {
+    border: 2px solid black;
+    border-radius: 5px;
+    margin-top: 70px;
+}
+.btn {
+    border: 2px solid aliceblue;
+    border-radius: 5px;
+    background-color: rgba(2, 2, 246,0.7);
+    color: white;
+}
+.btn:hover{
+    background-color: blue;
+    color: white;
+}
+.link{
+    text-decoration-line: none;
+    color: rgba(10, 10, 249,0.5);
+}
+.link:hover{
+    color: blue;
+}

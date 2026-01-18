@@ -1,0 +1,91 @@
+.home {
+    min-height: 100vh;
+    background: #0b0f16;
+    padding: 40px 18px;
+    color: white;
+}
+
+/* Hero */
+.home-hero {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.home-hero h1 {
+    font-size: 46px;
+    font-weight: 800;
+    margin-bottom: 12px;
+    line-height: 1.1;
+}
+
+.home-hero h1 span {
+    color: #7b61ff;
+}
+
+.home-hero p {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 16px;
+}
+
+/* Card */
+.home-card {
+    max-width: 800px;
+    margin: 35px auto;
+    padding: 25px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.home-card h2 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.home-card p {
+    margin-top: 10px;
+    color: rgba(255, 255, 255, 0.65);
+}
+
+/* Buttons */
+.home-actions {
+    display: flex;
+    gap: 15px;
+    margin-top: 18px;
+    flex-wrap: wrap;
+}
+
+.home-btn {
+    padding: 12px 20px;
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.06);
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.home-btn:hover {
+    transform: translateY(-2px);
+}
+
+.home-btn.primary {
+    background: linear-gradient(90deg, #3d7bff, #8a4dff);
+    border: none;
+}
+
+/* Footer */
+.home-footer {
+    text-align: center;
+    margin-top: 200px;
+    color: rgba(255, 255, 255, 0.55);
+    font-size: 13px;
+}
+
+.home-footer span {
+    color: #4f7cff;
+    font-weight: 700;
+}
